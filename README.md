@@ -1,16 +1,29 @@
-## Hi there 👋
+# 你好，我是 zkkz0044-dot
 
-<!--
-**zkkz0044-dot/zkkz0044-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## YESGOT AI 跨境网络终端
 
-Here are some ideas to get you started:
+我在做 **YESGOT AI 跨境网络终端**：一台预装调试好的路由器，插电连上 Wi-Fi，办公室和家里所有设备三网优化直连海外平台，电信、联通、移动全优化。店铺运营、选品调研、广告投放、客服沟通，无限流量，不用每台设备单独装软件、单独记账号密码。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 全家/团队共享：手机、电脑、平板、电视连上这个 Wi-Fi 即可使用
+- 无限流量 · 200Mbps 大带宽（付费终端）
+- 智能分流：国内网站直连本地宽带，跨境平台自动走可选国家节点
+- 零配置：出厂预装调试（OpenWrt），插电、接网线、连 Wi-Fi，三分钟搞定
+- 免费节点先测：邮箱注册领每月 20GB，共用限速，不用先付款；三档均可先免费测试 24 小时
+
+官网与免费测试：**[vpn.yesgot.com](https://vpn.yesgot.com)**
+
+## AI 助手实录
+
+这里记录我用 AI 助手做跨境网络终端的真实过程：产品打磨、官网与文档维护、客服与运营自动化、跨境电商场景（亚马逊 / eBay / TikTok Shop / 独立站 / AI 工具）的网络问题排查。
+
+- 用 AI 助手维护官网内容、FAQ 与使用说明
+- 用 AI 助手整理测速与稳定性记录，公开可复现的方法，不公开任何密钥、节点或客户资料
+- 用 AI 助手做代码与文档的日常迭代（见下方仓库）
+
+## 链接
+
+- YESGOT 主页仓库：https://github.com/zkkz0044-dot/YESGOT
+- 官网：https://vpn.yesgot.com
+- 咨询邮箱：support@yesgot.com
+
+> 本页不包含任何密钥、节点订阅链接或客户资料。免费节点请通过官网邮箱注册领取，不公开裸节点。
